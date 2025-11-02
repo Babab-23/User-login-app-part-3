@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Create Your Resume</h1>
+    <form action="/submit" method="POST">
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br>
+
+        <label>Phone:</label><br>
+        <input type="text" name="phone" required><br>
+
+        <label>Professional Summary:</label><br>
+        <textarea name="summary" required></textarea><br>
+
+        <label>Skills (comma-separated):</label><br>
+        <input type="text" name="skills" required><br>
+
+        <label>Education:</label><br>
+        <textarea name="education" required></textarea><br>
+
+        <label>Experience:</label><br>
+        <textarea name="experience" required></textarea><br>
+
+        <button type="submit">Generate Resume</button>
+    </form>
+</body>
+</html>
